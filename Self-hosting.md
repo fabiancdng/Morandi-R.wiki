@@ -1,4 +1,4 @@
-# A guide to host your own instance of Morandi
+# [WIP] A guide to host your own instance of Morandi
 As of writing this, self-hosting is the only option to use Morandi.
 
 The bot is WIP and hasn't reached its first stable release yet.
