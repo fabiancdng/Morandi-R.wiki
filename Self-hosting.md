@@ -1,9 +1,9 @@
 # A guide to host your own instance of Morandi
-Notice: As of writing this, self-hosting is the only option to use Morandi.
+As of writing this, self-hosting is the only option to use Morandi.
 
-The bot is WIP and we haven't reached v. 1.
+The bot is WIP and hasn't reached its first stable release yet.
 
-_**I do not recommend using Morandi in a genuine guild yet!**_
+Hence, _**I do not recommend using Morandi in a genuine guild yet!**_
 
 1. **Clone the Repository**
     + ```git clone https://github.com/fabiancdng/Morandi-R```
